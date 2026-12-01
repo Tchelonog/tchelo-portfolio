@@ -64,7 +64,7 @@ const thumbnails = [
     "slug": "hilux"
   },
   {
-    "image": "assets/02%20oleo%20thumb%20copy.jpg",
+    "image": "assets/1-gm-thumb-pt-v2.jpg",
     "title": "General Motors — Óleo",
     "advertiser": "General Motors",
     "slug": "gm-oleo"
@@ -172,7 +172,7 @@ const thumbnails = [
     "slug": "sony-microsystem"
   },
   {
-    "image": "assets/19%20bravia%20thumb%20copy.jpg",
+    "image": "assets/4-bravia-thumb-pt-v2.jpg",
     "title": "Bravia",
     "advertiser": "Sony",
     "slug": "sony-bravia"
