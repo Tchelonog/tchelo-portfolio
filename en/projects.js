@@ -405,14 +405,14 @@ const PROJECTS=[
    {
     "kind": "image",
     "src": "../assets/ans hilux pasta new port copy1.jpg",
-    "headline": "Go places you can't imagine even in your dreams. Maybe in your nightmares.",
+    "headline": "Go places you can't imagine even in your wildest dreams. Maybe in your sweetest nightmares.",
     "tagline": "Hilux. The journey is the destination.",
     "explanation": ""
    },
    {
     "kind": "image",
     "src": "../assets/ans hilux pasta new port copy3.jpg",
-    "headline": "Never stare down a wild animal. Unless you keep your distance.",
+    "headline": "Don't you ever stare down a wild animal. Unless you keep a safe distance.",
     "tagline": "Hilux. The journey is the destination.",
     "explanation": ""
    }
