@@ -521,7 +521,7 @@ const PROJECTS=[
    {
     "kind": "image",
     "src": "../assets/ans%20sw4%20pasta%20port%20copy3.jpg",
-    "headline": "A smart way to keep the family together. Give them room.",
+    "headline": "A smart way to keep the family close. Give them room.",
     "tagline": "SW4. The masterpiece you desire most.",
     "explanation": ""
    },
