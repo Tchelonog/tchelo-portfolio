@@ -95,8 +95,9 @@ const PROJECTS=[
   "items": [
    {
     "kind": "image",
-    "src": "../assets/puxe%20tv%20port%20pasta%20novo%20copy.jpg",
+    "src": "../assets/6-bravia-en-thin.jpg",
     "headline": "Bravia. Thin like never before.",
+    "noText": true,
     "explanation": "An insert in a magazine's TV-listings page. Pulling the tab slides out a paper-thin card shaped like the TV, demonstrating just how thin the Bravia is."
    }
   ]
@@ -123,6 +124,14 @@ const PROJECTS=[
     "src": "../assets/pranchabalinha52X36%20copy.jpg",
     "headline": "See how easy giving is. It doesn't take much.",
     "explanation": "In Brazil, people out of work often hang small bags of candy from car mirrors at red lights - offering something in return instead of simply asking for money. The vendor then comes back to collect payment or take the candy back.\n\nThis time, the note read:\n\n\"I'm not unemployed. I volunteer for CIAM, an organization working to include people with disabilities in society. The candy is yours to keep. If you'd like to give something in return, visit www.ciam.org.br and make a donation. Any amount. It means a lot to us.\""
+   },
+   {
+    "kind": "image",
+    "src": "../assets/7-ciam-mala-direta-en.jpg",
+    "label": "Direct Mail",
+    "headline": "",
+    "noText": true,
+    "explanation": ""
    }
   ]
  },
@@ -196,23 +205,20 @@ const PROJECTS=[
   "items": [
    {
     "kind": "image",
-    "src": "../assets/hopi%20pasta%20brinquedos%203.jpg",
+    "src": "../assets/1-hopi-en-montanha-russa.jpg",
     "headline": "Roller Coaster",
-    "tagline": "Hopi Hari attractions. The gift every child wants to play with.",
     "explanation": ""
    },
    {
     "kind": "image",
-    "src": "../assets/hopi%20pasta%20brinquedos%201.jpg",
+    "src": "../assets/3-hopi-en-ekatomb.jpg",
     "headline": "Ekatomb",
-    "tagline": "Hopi Hari attractions. The gift every child wants to play with.",
     "explanation": ""
    },
    {
     "kind": "image",
-    "src": "../assets/hopi%20pasta%20brinquedos%202.jpg",
+    "src": "../assets/2-hopi-en-tour-eiffel.jpg",
     "headline": "La Tour Eiffel",
-    "tagline": "Hopi Hari attractions. The gift every child wants to play with.",
     "explanation": ""
    }
   ]
@@ -372,8 +378,9 @@ const PROJECTS=[
   "items": [
    {
     "kind": "image",
-    "src": "../assets/jornal-GM%20copy.jpg",
+    "src": "../assets/4-gm-oleo-en.jpg",
     "headline": "Next time, use Genuine GM Parts.",
+    "noText": true,
     "explanation": "A double-page newspaper ad that looks like a sheet of newspaper placed under a car to catch an oil leak."
    }
   ]
@@ -619,12 +626,13 @@ if(project){
  const sections=p.items.map((item,i)=>{
  let heading="";
  if(i===0)heading=label(integrated?'Integrated Campaign<br>'+(item.kind==="video"?'Film':'Print'):firstLabels[slug]);
+ else if(item.label)heading=label(item.label,true);
  else if(slug!=="hopi-hari"&&item.kind!==p.items[i-1].kind)heading=label(slug==="ciam"?'Activation':item.kind==="video"?'Film':'Print',true);
  const media=item.kind==="image"?'<div class="metro-media"'+(slug==="sony-microsystem"?' style="background:transparent"':'')+'><a target="_blank" rel="noopener noreferrer" href="'+item.src.replaceAll(" ","%20")+'" aria-label="Open original artwork"><img loading="lazy" alt="'+escaped(p.name+(slug==="123milhas"?" — campaign concept artwork":" — original print advertisement"))+'" src="'+item.src.replaceAll(" ","%20")+'"'+(slug==="sony-microsystem"?' style="width:min(430px,100%)"':'')+'></a></div>':
  '<div class="metro-media"'+(slug==="derdic"?' style="flex-direction:column"':'')+'><video controls playsinline preload="metadata" aria-label="'+escaped(p.name+" campaign film")+'" src="'+item.src.replaceAll(" ","%20")+'">'+(slug==="hilux"?'<track kind="subtitles" srclang="en" label="English" src="../assets/hilux-en.vtt" default>':'')+(slug==="derdic"?'<track kind="subtitles" srclang="en" label="English" src="../assets/derdic-en.vtt">':'')+(slug==="sw4"?'<track kind="subtitles" srclang="en" label="English" src="../assets/sw4-en.vtt" default>':'')+(slug==="corolla"?'<track kind="subtitles" srclang="en" label="English" src="../assets/corolla-en.vtt" default>':'')+(slug==="salompas"?'<track kind="subtitles" srclang="en" label="English" src="../assets/salompas-en.vtt" default>':'')+(slug==="ciam"?'<track kind="subtitles" srclang="en" label="English" src="../assets/ciam-en.vtt" default>':'')+'Your browser does not support video playback.</video>'+(slug==="derdic"?'<div class="derdic-captions" style="background:#000;color:#fff;text-align:center;padding:10px 12px;font-size:15px;line-height:1.4;min-height:2.8em;width:100%;box-sizing:border-box" aria-live="polite"></div>':'')+'</div>';
  const translatedSlugs=["hilux","corolla","sw4","mercedes-sprinter","sony-bravia","ciam","sony-walkman","centro-cultura-judaica","hopi-hari-brinquedos","hopi-hari","droga-raia","gm-oleo"];
  let translation="";
- if(item.kind==="image"&&translatedSlugs.includes(slug)){
+ if(item.kind==="image"&&translatedSlugs.includes(slug)&&!item.noText){
   const note=slug==="ciam"?item.explanation.split("This time, the note read:\n\n")[1]:"";
   translation='<div class="piece-translation" style="margin:26px 0 14px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.4;color:#171717"><p style="margin:0;font-weight:700">'+escaped(item.headline)+'</p>'+(item.tagline?'<p class="piece-tagline" style="margin:6px 0 0;font-size:14px;font-weight:700">'+escaped(item.tagline)+'</p>':'')+(note?'<p class="piece-note" style="margin:12px 0 0;white-space:pre-line">'+escaped(note)+'</p>':'')+'</div>';
  }
