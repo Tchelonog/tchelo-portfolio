@@ -7,7 +7,7 @@ const thumbnails = [
     "slug": "hilux"
   },
   {
-    "image": "assets/02%20oleo%20thumb%20copy.jpg",
+    "image": "assets/5-gm-oleo-thumb-en.jpg",
     "title": "General Motors — Óleo",
     "advertiser": "General Motors",
     "slug": "gm-oleo"
