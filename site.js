@@ -259,6 +259,8 @@ if (project) {
         </div>
         <p class="ci-label ci-label-after">Ação</p>
         <div class="media"><img src="assets/pranchabalinha52X36%20copy.jpg" alt="CIAM — ação com balinhas, composição de duas fotografias"></div>
+        <p class="ci-label ci-label-after">Mala Direta</p>
+        <div class="media"><img src="assets/8-ciam-mala-direta-pt.jpg" alt="CIAM — mala direta enviada com uma nota verdadeira de 2 reais"></div>
       `;
     } else if (slug === 'salompas') {
       media = `<p class="ci-label ci-label-after">Filme</p>
