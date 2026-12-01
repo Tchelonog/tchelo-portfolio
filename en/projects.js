@@ -95,7 +95,7 @@ const PROJECTS=[
   "items": [
    {
     "kind": "image",
-    "src": "../assets/6-bravia-en-thin.jpg",
+    "src": "../assets/6-bravia-pagina-v2.jpg",
     "headline": "Bravia. Thin like never before.",
     "noText": true,
     "explanation": "An insert in a magazine's TV-listings page. Pulling the tab slides out a paper-thin card shaped like the TV, demonstrating just how thin the Bravia is."
@@ -378,7 +378,7 @@ const PROJECTS=[
   "items": [
    {
     "kind": "image",
-    "src": "../assets/4-gm-oleo-en.jpg",
+    "src": "../assets/3-gm-pagina-en-v2.jpg",
     "headline": "Next time, use Genuine GM Parts.",
     "noText": true,
     "explanation": "A double-page newspaper ad that looks like a sheet of newspaper placed under a car to catch an oil leak."
