@@ -87,7 +87,7 @@ const PROJECTS=[
   "name": "Sony Bravia",
   "head": {
    "title": "Sony Bravia",
-   "sub": "Thin Like Never Before",
+   "sub": "As thin as it gets.",
    "paragraph": "How do you show that a TV is ultra-thin using a magazine? With an insert the reader pulls: where a card would be, a Bravia. Out of the magazine, straight into the reader's hands.",
    "role": "concept / copywriting / art direction"
   },
@@ -96,7 +96,7 @@ const PROJECTS=[
    {
     "kind": "image",
     "src": "../assets/6-bravia-pagina-v2.jpg",
-    "headline": "Bravia. Thin like never before.",
+    "headline": "As thin as it gets.",
     "noText": true,
     "explanation": "An insert in a magazine's TV-listings page. Pulling the tab slides out a paper-thin card shaped like the TV, demonstrating just how thin the Bravia is."
    }
