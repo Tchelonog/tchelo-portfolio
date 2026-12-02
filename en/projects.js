@@ -45,7 +45,7 @@ const PROJECTS=[
   "head": {
    "title": "Monkey Cyber Café",
    "sub": "Load games, not guns",
-   "paragraph": "In a disarmament awareness campaign run by the cyber cafe, the ads flip the usual order: instead of the virtual world imitating reality, reality imitates the virtual world. Real people, real streets, in the graphic style of a video game. The shock is real. The gun is real.",
+   "paragraph": "In a disarmament awareness campaign run by the cyber café, the ads flip the usual order: instead of the virtual world imitating reality, reality imitates the virtual world. Real people, real streets, in the graphic style of a video game. The shock is real. The gun is real.",
    "role": "concept / copywriting / art direction"
   },
   "description": "Integrated disarmament awareness campaign for Monkey Cyber Café, featuring a film and print advertisements.",
@@ -108,7 +108,7 @@ const PROJECTS=[
   "head": {
    "title": "CIAM",
    "sub": "Lead by Giving",
-   "paragraph": "Every commercial costs money, however little. The CIAM - Centro Israelita de Apoio Multidisciplinar - film cut every cost it could: no editing, no supers, no logo end card. An employee writes the message on a sheet of paper and holds it up to the camera. For the institution, every cent has to go further for the people it cares for. In the print pieces, CIAM goes first: volunteers hand out small bags of candy as a gift and invite whoever receives one to give something back with a donation, passing the responsibility on.",
+   "paragraph": "Every commercial costs money, however little. The CIAM – Centro Israelita de Apoio Multidisciplinar – film cut every cost it could: no editing, no supers, no logo end card. An employee writes the message on a sheet of paper and holds it up to the camera. For the institution, every cent has to go further for the people it cares for. In the print pieces, CIAM goes first: volunteers hand out small bags of candy as a gift and invite whoever receives one to give something back with a donation, passing the responsibility on.",
    "role": "concept / copywriting / art direction"
   },
   "description": "Commercial and street activation created to encourage donations to CIAM (Centro Israelita de Apoio Multidisciplinar).",
@@ -237,20 +237,20 @@ const PROJECTS=[
    {
     "kind": "image",
     "src": "../assets/lay%20metro%20copy1.jpg",
-    "headline": "Print execution 1",
-    "explanation": "Original Portuguese artwork; English headline adaptation to be reviewed."
+    "headline": "From Carandiru to Liberdade in five minutes.",
+    "explanation": ""
    },
    {
     "kind": "image",
     "src": "../assets/lay%20metro%20copy2.jpg",
-    "headline": "Print execution 2",
-    "explanation": "Original Portuguese artwork; English headline adaptation to be reviewed."
+    "headline": "The best way to overtake the traffic? Go under it.",
+    "explanation": ""
    },
    {
     "kind": "image",
     "src": "../assets/lay%20metro%20copy3.jpg",
-    "headline": "Print execution 3",
-    "explanation": "Original Portuguese artwork; English headline adaptation to be reviewed."
+    "headline": "Every time a hole opens up in the road, we celebrate.",
+    "explanation": ""
    }
   ]
  },
@@ -266,7 +266,7 @@ const PROJECTS=[
     "Clube de Criação de <br class=\"ph-br-d\">São Paulo Annual"
    ]
   },
-  "description": "A commercial selected for the Clube de Criação de São Paulo (CCSP) annual. Created for Derdic, an institution specializing in bilingual deaf education, Brazilian Sign Language (Libras) and professional inclusion.",
+  "description": "A commercial selected for the Clube de Criação de São Paulo Annual. Created for Derdic, an institution specializing in bilingual deaf education, Brazilian Sign Language (Libras) and professional inclusion.",
   "items": [
    {
     "kind": "video",
@@ -321,7 +321,7 @@ const PROJECTS=[
   "slug": "onu",
   "name": "United Nations",
   "head": {
-   "title": "UN",
+   "title": "United Nations",
    "sub": "Undo War",
    "paragraph": "The world lives at war, one war after another. That is what the UN exists for: to work for peace. The idea of this campaign lives in the name itself. UN, from United Nations, becomes a prefix that undoes. In each piece, a verb that starts with the initials and ends with the violence undone. International campaign, never run.",
    "role": "concept / copywriting / art direction"
@@ -369,12 +369,12 @@ const PROJECTS=[
    "paragraph": "You know that sheet of newspaper spread under the car to soak up the oil leak? One Sunday, it was the newspaper's own center spread. GM's double page recreated that oil-stained sheet, exactly like the one lying on the garage floor. Well, better use genuine parts.",
    "role": "concept / art direction",
    "awards": [
-    "Silver medal at the CCSP",
+    "Silver medal at the <br class=\"ph-br-d\">Clube de Criação de <br class=\"ph-br-d\">São Paulo Annual",
     "Media shortlist at the <br class=\"ph-br-d\">Cannes Lions Festival",
     "Winner of the ANJ Award for <br class=\"ph-br-d\">Advertising Creation, <br class=\"ph-br-m\">granted by the <br class=\"ph-br-d\">National Newspaper Association"
    ]
   },
-  "description": "Silver Medal at the Clube de Criação de São Paulo (CCSP), Cannes Media finalist and ANJ Award winner. A double-page newspaper execution simulates a sheet placed beneath a car to catch leaking engine oil.",
+  "description": "Silver Medal at the Clube de Criação de São Paulo Annual, Media shortlist at Cannes Lions and ANJ Award winner. A double-page newspaper execution simulates a sheet placed beneath a car to catch leaking engine oil.",
   "items": [
    {
     "kind": "image",
@@ -391,7 +391,7 @@ const PROJECTS=[
   "head": {
    "title": "Toyota Hilux",
    "sub": "The Journey Is the Destination",
-   "paragraph": "A life without obstacles would be so much better, right? Not for pickup drivers, according to the research I took part in. The launch campaign for the new Hilux bet on exactly that: mud, potholes and challenge as an invitation, not a problem. Hence the concept 'The journey is the destination'. I followed the campaign through production: shoots, stills, finishing and delivery to the client.",
+   "paragraph": "A life without obstacles would be so much better, right? Not for pickup drivers, according to the research I took part in. The launch campaign for the new Hilux bet on exactly that: mud, potholes and challenge as an invitation, not a problem. Hence the concept “The journey is the destination”. I followed the campaign through production: shoots, stills, finishing and delivery to the client.",
    "role": "co-creation / concept / art direction / headline writing"
   },
   "description": "Integrated launch campaign for the new Toyota Hilux, including a film and print ads.",
@@ -437,7 +437,7 @@ const PROJECTS=[
     "Clube de Criação de <br class=\"ph-br-d\">São Paulo Annual"
    ]
   },
-  "description": "Published in the Clube de Criação de São Paulo (CCSP) annual. Stickers applied to escalators advertise Hopi Hari's new roller coaster.",
+  "description": "Published in the Clube de Criação de São Paulo Annual. Stickers applied to escalators advertise Hopi Hari's new roller coaster.",
   "items": [
    {
     "kind": "image",
@@ -455,7 +455,7 @@ const PROJECTS=[
  },
  {
   "slug": "corolla",
-  "name": "Toyota Corolla",
+  "name": "Toyota Corolla 2.0",
   "head": {
    "title": "Toyota Corolla",
    "sub": "Motor City",
@@ -483,12 +483,18 @@ const PROJECTS=[
     "headline": "The fastest acceleration in its class. For more information, see your cardiologist.",
     "tagline": "Corolla. Driving is amazing.",
     "explanation": ""
+   },
+   {
+    "kind": "video",
+    "src": "../assets/1-corolla-posto.mp4",
+    "headline": "Gas station film",
+    "explanation": ""
    }
   ]
  },
  {
   "slug": "droga-raia",
-  "name": "Droga Raia",
+  "name": "Droga Raia — Erectile Dysfunction",
   "head": {
    "title": "Droga Raia",
    "sub": "The Inflatable Tube Man",
@@ -498,7 +504,7 @@ const PROJECTS=[
     "Clube de Criação de <br class=\"ph-br-d\">São Paulo Annual"
    ]
   },
-  "description": "Alternative-media activation for Droga Raia, featured in the Clube de Criação de São Paulo (CCSP) annual.",
+  "description": "Alternative-media activation for Droga Raia, featured in the Clube de Criação de São Paulo Annual.",
   "items": [
    {
     "kind": "image",
@@ -561,7 +567,7 @@ const PROJECTS=[
     "Clube de Criação de <br class=\"ph-br-d\">São Paulo Annual"
    ]
   },
-  "description": "Finalist in the Media category at the Cannes Festival and published in the Clube de Criação de São Paulo (CCSP) annual. An electrostatic bird-dropping sticker was applied to the windows of cars parked near a car wash.",
+  "description": "Media shortlist at Cannes Lions and published in the Clube de Criação de São Paulo Annual. An electrostatic bird-dropping sticker was applied to the windows of cars parked near a car wash.",
   "items": [
    {
     "kind": "image",
@@ -629,7 +635,7 @@ if(project){
  else if(item.label)heading=label(item.label,true);
  else if(slug!=="hopi-hari"&&item.kind!==p.items[i-1].kind)heading=label(slug==="ciam"?'Activation':item.kind==="video"?'Film':'Print',true);
  const media=item.kind==="image"?'<div class="metro-media"'+(slug==="sony-microsystem"?' style="background:transparent"':'')+'><a target="_blank" rel="noopener noreferrer" href="'+item.src.replaceAll(" ","%20")+'" aria-label="Open original artwork"><img loading="lazy" alt="'+escaped(p.name+(slug==="123milhas"?" — campaign concept artwork":" — original print advertisement"))+'" src="'+item.src.replaceAll(" ","%20")+'"'+(slug==="sony-microsystem"?' style="width:min(430px,100%)"':'')+'></a></div>':
- '<div class="metro-media"'+(slug==="derdic"?' style="flex-direction:column"':'')+'><video controls playsinline preload="metadata" aria-label="'+escaped(p.name+" campaign film")+'" src="'+item.src.replaceAll(" ","%20")+'">'+(slug==="hilux"?'<track kind="subtitles" srclang="en" label="English" src="../assets/hilux-en.vtt" default>':'')+(slug==="derdic"?'<track kind="subtitles" srclang="en" label="English" src="../assets/derdic-en.vtt">':'')+(slug==="sw4"?'<track kind="subtitles" srclang="en" label="English" src="../assets/sw4-en.vtt" default>':'')+(slug==="corolla"?'<track kind="subtitles" srclang="en" label="English" src="../assets/corolla-en.vtt" default>':'')+(slug==="salompas"?'<track kind="subtitles" srclang="en" label="English" src="../assets/salompas-en.vtt" default>':'')+(slug==="ciam"?'<track kind="subtitles" srclang="en" label="English" src="../assets/ciam-en.vtt" default>':'')+'Your browser does not support video playback.</video>'+(slug==="derdic"?'<div class="derdic-captions" style="background:#000;color:#fff;text-align:center;padding:10px 12px;font-size:15px;line-height:1.4;min-height:2.8em;width:100%;box-sizing:border-box" aria-live="polite"></div>':'')+'</div>';
+ '<div class="metro-media"'+(slug==="derdic"?' style="flex-direction:column"':'')+'><video controls playsinline preload="metadata" aria-label="'+escaped(p.name+" campaign film")+'" src="'+item.src.replaceAll(" ","%20")+'">'+(slug==="hilux"?'<track kind="subtitles" srclang="en" label="English" src="../assets/hilux-en.vtt" default>':'')+(slug==="derdic"?'<track kind="subtitles" srclang="en" label="English" src="../assets/derdic-en.vtt">':'')+(slug==="sw4"?'<track kind="subtitles" srclang="en" label="English" src="../assets/sw4-en.vtt" default>':'')+(slug==="corolla"?'<track kind="subtitles" srclang="en" label="English" src="../assets/'+(item.src.indexOf("posto")>-1?"corolla-posto-en":"corolla-en")+'.vtt" default>':'')+(slug==="salompas"?'<track kind="subtitles" srclang="en" label="English" src="../assets/salompas-en.vtt" default>':'')+(slug==="ciam"?'<track kind="subtitles" srclang="en" label="English" src="../assets/ciam-en.vtt" default>':'')+'Your browser does not support video playback.</video>'+(slug==="derdic"?'<div class="derdic-captions" style="background:#000;color:#fff;text-align:center;padding:10px 12px;font-size:15px;line-height:1.4;min-height:2.8em;width:100%;box-sizing:border-box" aria-live="polite"></div>':'')+'</div>';
  const translatedSlugs=["hilux","corolla","sw4","mercedes-sprinter","sony-bravia","ciam","sony-walkman","centro-cultura-judaica","hopi-hari-brinquedos","hopi-hari","droga-raia","gm-oleo"];
  let translation="";
  if(item.kind==="image"&&translatedSlugs.includes(slug)&&!item.noText){
