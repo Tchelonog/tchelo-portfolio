@@ -186,10 +186,6 @@ body.lightbox-open{overflow:hidden}
 .animation-credits p{margin:0;color:#444}
 @media(max-width:600px){.animation-projects{gap:52px}.animation-project .authorial-project-type{margin-bottom:18px}.animation-credits{margin-top:12px}}
 
-/* Terceira thumbnail autoral: experiências criativas para empresas */
-.authorial-slot-experiences>img{transition:none}
-.authorial-slot-experiences:hover>img{transform:none}
-
 /* Trabalhos autorais 03: experiências criativas para empresas */
 .experiences-page .experience-case h1{font-size:clamp(32px,4.6vw,58px);line-height:1.08;margin-bottom:38px}
 .experience-case-copy{max-width:850px;margin-bottom:35px}
